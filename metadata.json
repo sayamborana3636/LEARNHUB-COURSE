@@ -1,0 +1,6 @@
+{
+  "name": "LEARNHUB",
+  "description": "Online course management platform with verified UPI enrolment, structured course delivery, student portal, private admin studio, and doubt-clearing session scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
